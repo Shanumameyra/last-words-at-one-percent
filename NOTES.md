@@ -31,4 +31,14 @@ Baris terpilih:
 
 ## Tes lokal
 
-(Diisi setelah build.)
+- 2 run byte-identik, deterministik.
+- sha256: `3cc4d140990bb8290e7439851fce09239c8088cc9ab6f00dd3794eeefe9e9afa`
+- 64 karakter / 1 baris, gate OK (UTF-8, 1–200 karakter).
+
+## Repo / submit
+
+- Repo: https://github.com/Shanumameyra/last-words-at-one-percent
+- Commit awal: 62a252e06d83ee6669cac517fc490bcdab0422a4 (remote HEAD terverifikasi cocok via git ls-remote, 3 Des ~11:10 WIB — push builder ternyata berhasil meski exec-nya kena check).
+- GitHub About: homepage = halaman bounty, topic `makefun` (di-set finisher 3 Des ~11:10 WIB, terverifikasi via gh repo view).
+- Builder: agent e78d7159-dde0-4a48-8f9b-57319973e3ed (selesai 3 Des ~02:57 WIB, terblokir check call_01a238549b8c7740a94154d24be1b09e pada git push — ditutup blanket Romi 3 Des 11:05 WIB).
+- Finisher: agent ab9c429e-a694-4592-ab02-7aef3df1aaf4.
